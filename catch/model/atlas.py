@@ -46,7 +46,7 @@ class ATLAS:
     def diff_url(self) -> Union[str, None]:
         # generate URL to difference image based on prime LID
         if self.diff:
-            lid: str = self.product_id.replace("_fits", "_diff")
+            lid: str = self.product_id.replace(".fits", ".diff")
             return f"{_ARCHIVE_URL_PREFIX}/{lid}"
         else:
             # this image has no diff
