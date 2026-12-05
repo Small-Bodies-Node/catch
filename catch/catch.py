@@ -584,6 +584,7 @@ class Catch(SBSearch):
                 self.source.__obscode__,
                 start=Time(mjd_start - 1, format="mjd"),
                 stop=Time(mjd_stop + 1, format="mjd"),
+                cache=False,
             )
         except Exception as e:
             raise EphemerisError("Could not get an ephemeris.") from e
