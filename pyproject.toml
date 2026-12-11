@@ -24,7 +24,7 @@ dependencies = [
     "astroquery>=0.4.11",
     "pds4_tools>=1.4",
     "sbpy>=0.6",
-    "sbsearch>=3.1",
+    "sbsearch>=3.2",
 ]
 dynamic = ["version"]
 
